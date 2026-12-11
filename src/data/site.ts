@@ -15,8 +15,8 @@ export const site = {
   analytics: {
     enabled: true,
     provider: "Umami",
-    scriptUrl: "https://analytics.crawlfoundry.com/script.js",
-    websiteId: "3daeb0a6-f2e9-4a0f-8c90-8eb6763b659c",
+    scriptUrl: "https://app.crawlfoundry.com/api/website-analytics/script",
+    websiteId: "8a28deb5-a9ba-42d2-a555-6713cd071768",
     domains: "ai-fanout.com,www.ai-fanout.com",
     respectsDoNotTrack: true,
     excludesSearchAndHash: true,

@@ -42,7 +42,10 @@ export function trackProductEvent(name, data = {}) {
     return true;
   };
   if (send()) return true;
-  window.setTimeout(send, 800);
+  // The Crawl Foundry snippet loads Umami in a second step, so keep retrying briefly.
+  let attempts = 0;
+  const retry = () => { if (!send() && ++attempts < 15) window.setTimeout(retry, 800); };
+  window.setTimeout(retry, 800);
   return false;
 }
 
